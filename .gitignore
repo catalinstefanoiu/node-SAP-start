@@ -1,0 +1,9 @@
+# Node.js
+node_modules/
+npm-debug.log
+.DS_Store # macOS specific
+.env # If you ever use environment variables for secrets
+
+# Cloud Foundry specific
+manifest.yml # If you generate it dynamically, but usually it's committed
+# Add any other temporary files or logs you don't want to commit
